@@ -7,3 +7,5 @@
 5. Подзапросы
 6. DDL
 7. Ограничения. PRIMARY KEY, UNIQUE, управление ограничениями.
+8. INSERT
+9. UPDATE, DELETE
